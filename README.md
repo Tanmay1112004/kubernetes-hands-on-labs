@@ -115,8 +115,6 @@ git init
 git add .
 git commit -m "Add Kubernetes hands-on practice labs"
 git branch -M main
-git remote add origin https://github.com/<your-username>/kubernetes-hands-on-labs.git
+git remote add origin https://github.com/Tanmay1112004/kubernetes-hands-on-labs.git
 git push -u origin main
 ```
-
-Replace `<your-username>` with your GitHub username. Create an empty repository on GitHub first, then run these commands from this project directory.
