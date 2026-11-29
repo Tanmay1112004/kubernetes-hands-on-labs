@@ -1,0 +1,19 @@
+# Local notes and evidence
+evidence/
+*.log
+*.out
+
+# Kubernetes credentials and secrets
+.kube/
+kubeconfig
+admin.conf
+*.pem
+*.key
+.env
+.env.*
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

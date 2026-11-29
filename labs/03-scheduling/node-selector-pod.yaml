@@ -1,0 +1,15 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: node-selector-demo
+  labels:
+    app: node-selector-demo
+spec:
+  nodeSelector:
+    practice-node: blue
+  containers:
+    - name: nginx
+      image: nginx:stable
+      ports:
+        - name: http
+          containerPort: 80

@@ -1,0 +1,19 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: nginx-rollout-lab
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: nginx-rollout-lab
+  template:
+    metadata:
+      labels:
+        app: nginx-rollout-lab
+    spec:
+      containers:
+        - name: nginx
+          image: nginx:stable
+          ports:
+            - containerPort: 80
